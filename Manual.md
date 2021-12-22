@@ -1,0 +1,1 @@
+Welcome to the Sneaker manual. This serves to be a simple introduction and overview for how to use Sneaker within the context of multiplayer DCS servers.
